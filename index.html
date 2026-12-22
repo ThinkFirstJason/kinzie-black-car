@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TFS portfolio demo. Kinzie Black Car is a fictional business: keep it out of search engines. No tracking tags on purpose. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Kinzie Black Car | Chicago Black Car Service (TFS demo)</title>
+<meta name="description" content="Kinzie Black Car is a fictional Chicago black car service, built by ThinkFirst Studios as a demo website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100,200..900;1,100,200..400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/river-rain.webp" imagesrcset="assets/img/river-rain-1200.webp 1200w, assets/img/river-rain.webp 2400w" imagesizes="100vw">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="assets/css/site.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- 1. Header (Tracks&Co: wordmark left, nav centred, outline button right, hairline under) -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-logo wordmark" href="./" aria-label="Kinzie Black Car, home">
+      <span class="wordmark__name">Kinzie</span><span class="wordmark__sub mono">Black car<br>Chicago</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#airports">Airports</a>
+      <a href="#where">Destinations</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="site-actions">
+      <a class="site-phone" href="tel:+13125550142">(312) 555-0142</a>
+      <a class="btn btn--line btn--sm" href="book/">Book Now</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="#services">Services</a>
+  <a href="#airports">Airports</a>
+  <a href="#where">Destinations</a>
+  <a href="#faq">FAQ</a>
+  <a href="book/">Book a ride</a>
+  <a class="mm-phone" href="tel:+13125550142">Call (312) 555-0142</a>
+</nav>
+
+<main id="main">
+
+<!-- 2. Hero (Tracks&Co hero: giant caps H1 left, short sub, buttons, photo caption top right. Le Mans: thin italic second line)
+     The Merchandise Mart in the photo sits on Kinzie Street. -->
+<section class="hero" aria-labelledby="hero-title">
+  <img class="hero__img" src="assets/img/river-rain.webp" srcset="assets/img/river-rain-1200.webp 1200w, assets/img/river-rain.webp 2400w" sizes="100vw" width="2400" height="1600" alt="The Chicago River on a rainy night, looking west past the Wells Street Bridge to the lit Merchandise Mart" fetchpriority="high">
+  <div class="hero__inner wrap">
+    <p class="hero__caption mono" aria-hidden="true">Chicago River<br>River North</p>
+    <div class="hero__content">
+      <h1 id="hero-title" class="hero__title"><span class="heavy">Chicago</span> <span class="thin">black car service.</span></h1>
+      <p class="hero__sub">O'Hare, Midway, the Loop and the North Shore. Flat rates quoted before you book, and we track your flight so your driver is there when you&nbsp;land.</p>
+      <div class="hero__actions">
+        <a class="btn btn--fill btn--lg" href="book/">Book Now</a>
+        <a class="btn btn--line btn--lg" href="tel:+13125550142">Call <span class="nowrap">(312) 555-0142</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Spec band (Tracks&Co light spec section: label/value column, big centre field, rule list and black info card, dashed grid) -->
+<section class="spec" aria-labelledby="spec-title">
+  <div class="wrap spec__grid">
+    <dl class="spec__facts">
+      <div><dt class="mono mono--soft">Service area</dt><dd>Chicago and the North&nbsp;Shore</dd></div>
+      <div><dt class="mono mono--soft">Hours</dt><dd>24/7/365</dd></div>
+      <div><dt class="mono mono--soft">Rates</dt><dd>Flat, quoted upfront</dd></div>
+    </dl>
+    <div class="spec__centre">
+      <h2 id="spec-title" class="spec__title"><span class="heavy">Where are we</span> <span class="thin">taking you?</span></h2>
+      <p class="spec__lead">Pick your pickup, drop-off, date and time online, and see your flat rate before you&nbsp;book.</p>
+      <ul class="spec__codes" aria-label="Airports we serve">
+        <li>ORD</li><li>MDW</li><li>PWK</li><li>GYY</li><li>MKE</li>
+      </ul>
+      <p class="mono mono--soft spec__codes-note">Plus private FBOs and Union Station</p>
+    </div>
+    <div class="spec__side">
+      <div class="spec__details">
+        <p class="mono">Every ride</p>
+        <ul>
+          <li>Private, never shared</li>
+          <li>Flights tracked in real time</li>
+          <li>Car seats on request</li>
+          <li>No surge pricing</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <p class="mono info-card__label">Same-day rides</p>
+        <p>For rides in the next 12 hours, call or&nbsp;text.</p>
+        <a class="info-card__phone" href="tel:+13125550142">(312) 555-0142</a>
+        <div class="info-card__foot"><a class="arrow-link" href="sms:+13125550142">Text us</a><span class="mono">24/7</span></div>
+      </div>
+    </div>
+    <div class="spec__foot">
+      <p class="mono mono--soft"><span>Book online</span><a class="arrow-link" href="book/">Book your ride</a></p>
+      <p class="mono mono--soft">River North, Chicago</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Services (Tracks&Co ruled grid with "/ 01" labels; dashed cells, no cards, no icons) -->
+<section class="section section--dark services" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="mono mono--silver">/ 02 Services</p>
+      <h2 id="services-title" class="sec-title"><span class="heavy">A ride for</span> <span class="thin">every occasion.</span></h2>
+      <p class="sec-head__text">Airport runs, client pickups and big nights across Chicago and the suburbs. One flat rate, no surge&nbsp;pricing.</p>
+    </div>
+    <ul class="svc-grid">
+      <li data-up><p class="mono mono--silver">01 / Airports</p><h3>O'Hare and Midway</h3><p>Terminal pickups at ORD and MDW, with your flight tracked so a delay never leaves you&nbsp;waiting.</p><a class="arrow-link" href="book/">Book an airport ride</a></li>
+      <li data-up><p class="mono mono--silver">02 / Business</p><h3>Corporate and roadshows</h3><p>Meetings in the Loop, client pickups and full-day roadshows, one car or&nbsp;several.</p><a class="arrow-link" href="book/">Book a corporate ride</a></li>
+      <li data-up><p class="mono mono--silver">03 / Celebrations</p><h3>Weddings</h3><p>The couple and the wedding party, from the ceremony to the reception and&nbsp;home.</p><a class="arrow-link" href="book/">Plan wedding cars</a></li>
+      <li data-up><p class="mono mono--silver">04 / Big nights</p><h3>Prom</h3><p>There on time, home after the dance, with a driver parents can&nbsp;reach.</p><a class="arrow-link" href="book/">Book a prom ride</a></li>
+      <li data-up><p class="mono mono--silver">05 / Events</p><h3>Concerts and games</h3><p>United Center, Soldier Field and Wrigley Field, dropped off close and picked up&nbsp;after.</p><a class="arrow-link" href="book/">Book an event ride</a></li>
+      <li data-up><p class="mono mono--silver">06 / Tours</p><h3>Lakefront and city tours</h3><p>The lakefront, the Magnificent Mile and the neighborhoods, at your own&nbsp;pace.</p><a class="arrow-link" href="book/">Plan a tour</a></li>
+      <li data-up><p class="mono mono--silver">07 / By the hour</p><h3>Hourly car service</h3><p>A car and driver for as long as you need them, for errands, meetings or a full&nbsp;day.</p><a class="arrow-link" href="book/">Book by the hour</a></li>
+      <li data-up><p class="mono mono--silver">08 / Nights out</p><h3>Dinner and a show</h3><p>Dinner in the West Loop, a show downtown, and a ride home at the end of the&nbsp;night.</p><a class="arrow-link" href="book/">Book a night out</a></li>
+    </ul>
+    <p class="services__more"><span>Need several cars for one event? Call or text and we'll plan&nbsp;it.</span> <a class="arrow-link" href="tel:+13125550142">Call <span class="nowrap">(312) 555-0142</span></a></p>
+  </div>
+</section>
+
+<!-- 5. Why Kinzie (Le Mans white editorial row: two-weight heading, numbered points and button left, two staggered photos right) -->
+<section class="section section--bone why" id="why" aria-labelledby="why-title">
+  <div class="wrap why__grid">
+    <div class="why__text">
+      <p class="mono mono--soft">/ 03 Why Kinzie</p>
+      <h2 id="why-title" class="sec-title"><span class="heavy">A smoother ride,</span> <span class="thin">start to finish.</span></h2>
+      <ol class="why__list">
+        <li data-up><span class="mono mono--soft">01</span><div><h3>We watch your flight</h3><p>We track flights in real time, so your driver is at O'Hare or Midway when you land, early or late. Curbside pickup, or meet and greet with your name on a sign at baggage&nbsp;claim.</p></div></li>
+        <li data-up><span class="mono mono--soft">02</span><div><h3>Car seats, at no extra&nbsp;cost</h3><p>Infant seats, convertible seats and boosters. Tell us your kids' ages when you book, and the right seats are installed before we pull&nbsp;up.</p></div></li>
+        <li data-up><span class="mono mono--soft">03</span><div><h3>One price, quoted before you&nbsp;book</h3><p>You see the flat rate before you pay. No surge pricing on game nights, and no surprise fees at the end of the&nbsp;ride.</p></div></li>
+      </ol>
+      <div class="why__foot">
+        <a class="btn btn--line-ink" href="book/">Book a ride</a>
+      </div>
+    </div>
+    <div class="why__media">
+      <!-- PHOTO SLOT (pending): real stock photo of a chauffeur at a black car, or airport curbside pickup. No plates or company logos. -->
+      <figure class="why__photo why__photo--tall"><img src="assets/img/ohare-terminal-1200.webp" srcset="assets/img/ohare-terminal-1200.webp 1200w, assets/img/ohare-terminal.webp 2400w" sizes="(min-width: 900px) 30vw, 70vw" width="1200" height="895" loading="lazy" alt="Travelers walking through the long glass and steel hall of an O'Hare terminal"><figcaption class="mono">ORD / Flights tracked</figcaption></figure>
+      <!-- PHOTO SLOT (pending): plain car seat, no characters or brand logos. -->
+      <figure class="why__photo why__photo--small"><img src="assets/img/seat-infant.webp" width="547" height="700" loading="lazy" alt="Infant car seat with a carry handle and canopy, on its base"><figcaption class="mono">Car seats / On request</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Traveling with kids (Tracks&Co label column left, content right; seat cards in hairline cells) -->
+<section class="section section--dark-2 kids" id="kids" aria-labelledby="kids-title">
+  <div class="wrap">
+    <div class="kids__head">
+      <div>
+        <p class="mono mono--silver">/ 04 Family travel</p>
+        <h2 id="kids-title" class="sec-title"><span class="heavy">Traveling</span> <span class="thin">with kids.</span></h2>
+      </div>
+      <div class="kids__text">
+        <p class="kids__gift">Car seats are free on every ride.</p>
+        <p>Rear-facing infant seats, convertible seats and boosters, cleaned after every ride. Tell us your kids' ages when you book and we bring the right&nbsp;ones.</p>
+        <a class="arrow-link" href="book/">Book a family ride</a>
+      </div>
+    </div>
+    <div class="seat-slider">
+      <div class="seat-slider__bar">
+        <p class="mono mono--silver">Seats we carry</p>
+        <div class="seat-slider__nav" data-seat-nav hidden>
+          <button type="button" class="seat-slider__btn" data-seat-prev aria-label="Previous seats">&larr;</button>
+          <button type="button" class="seat-slider__btn" data-seat-next aria-label="Next seats">&rarr;</button>
+        </div>
+      </div>
+      <!-- PHOTO SLOTS (pending): generic stock photos of plain seats, no characters or brand logos -->
+      <ul class="seat-list seat-list--4" data-seat-track>
+        <li><div class="seat-list__img"><img src="assets/img/seat-infant.webp" width="547" height="700" loading="lazy" alt="Infant car seat with a carry handle and canopy, on its base"></div><p class="mono mono--silver">Infant</p><h3>Infant seat</h3><p>Rear facing</p></li>
+        <li><div class="seat-list__img"><img src="assets/img/seat-convertible.webp" width="547" height="700" loading="lazy" alt="Convertible car seat in black and grey with a five-point harness and cup holders"></div><p class="mono mono--silver">Toddler</p><h3>Convertible seat</h3><p>Rear or forward facing</p></li>
+        <li><div class="seat-list__img"><img src="assets/img/seat-highback.webp" width="433" height="700" loading="lazy" alt="High-back booster seat in black and red with a harness"></div><p class="mono mono--silver">Big kids</p><h3>High-back booster</h3><p>Harness, then seat belt</p></li>
+        <li><div class="seat-list__img"><img src="assets/img/seat-booster.webp" width="700" height="548" loading="lazy" alt="Backless booster seat in black and grey with armrests and cup holders"></div><p class="mono mono--silver">Big kids</p><h3>Booster seat</h3><p>Backless</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Destinations: Scroll Expand Gallery (Cycloto, MIT, vanilla JS port in assets/js/site.js). Le Mans dark frame, Tracks&Co caps. -->
+<section class="dest" id="where" aria-labelledby="dest-title">
+  <div class="wrap">
+    <div class="sec-head dest__head">
+      <p class="mono mono--silver">/ 05 Destinations</p>
+      <h2 id="dest-title" class="sec-title"><span class="heavy">Lakefront to Loop,</span> <span class="thin">door to door.</span></h2>
+      <div class="dest__headside">
+        <p class="sec-head__text">Anywhere in Chicago and the suburbs, and out to O'Hare, Midway and&nbsp;Milwaukee.</p>
+        <a class="arrow-link" href="book/">Book a ride</a>
+      </div>
+    </div>
+  </div>
+  <div class="sxg" data-sxg role="region" aria-label="Places we drive to">
+    <div class="sxg__stage">
+      <div class="sxg__box">
+        <div class="sxg__layer">
+          <div class="sxg__media"><img src="assets/img/ohare-tunnel-1200.webp" srcset="assets/img/ohare-tunnel-1200.webp 1200w, assets/img/ohare-tunnel.webp 2400w" sizes="100vw" width="2400" height="1600" loading="lazy" alt="The lit underground walkway between Concourse C and Terminal 1 at O'Hare, with neon tubes overhead and colored glass walls"></div>
+          <div class="sxg__title"><p class="mono">01 / ORD</p><h3>O'Hare</h3></div>
+        </div>
+        <div class="sxg__layer">
+          <div class="sxg__media"><img src="assets/img/river-night-2-1200.webp" srcset="assets/img/river-night-2-1200.webp 1200w, assets/img/river-night-2.webp 2400w" sizes="100vw" width="2400" height="1603" loading="lazy" alt="Downtown Chicago towers lit at night along the Chicago River, with boats docked at the riverwalk"></div>
+          <div class="sxg__title"><p class="mono">02 / Downtown</p><h3>The Loop</h3></div>
+        </div>
+        <div class="sxg__layer">
+          <div class="sxg__media"><img src="assets/img/lakefront-night-1200.webp" srcset="assets/img/lakefront-night-1200.webp 1200w, assets/img/lakefront-night.webp 2400w" sizes="100vw" width="2400" height="1611" loading="lazy" alt="The Chicago skyline lit up at dusk across the water of Lake Michigan"></div>
+          <div class="sxg__title"><p class="mono">03 / Lake Michigan</p><h3>The lakefront</h3></div>
+        </div>
+        <div class="sxg__layer">
+          <div class="sxg__media"><img src="assets/img/evanston-aerial-1200.webp" srcset="assets/img/evanston-aerial-1200.webp 1200w, assets/img/evanston-aerial.webp 2400w" sizes="100vw" width="2400" height="1801" loading="lazy" alt="Evanston from the air, tree-lined streets and a lighthouse on the Lake Michigan shore, with the Chicago skyline far in the distance"></div>
+          <div class="sxg__title"><p class="mono">04 / Evanston to Lake Forest</p><h3>The North Shore</h3></div>
+        </div>
+        <div class="sxg__layer">
+          <div class="sxg__media"><img src="assets/img/river-night-1200.webp" srcset="assets/img/river-night-1200.webp 1200w, assets/img/river-night.webp 2400w" sizes="100vw" width="2400" height="1603" loading="lazy" alt="Fireworks over the Chicago River at night, with lit towers and the riverwalk below"></div>
+          <div class="sxg__title"><p class="mono">05 / After dark</p><h3>Nights out</h3></div>
+        </div>
+      </div>
+      <ol class="sxg__count mono" aria-hidden="true"><li>01</li><li>02</li><li>03</li><li>04</li><li>05</li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Airports and stations (Le Mans dark data card with one huge thin number, beside a Tracks&Co spec list) -->
+<section class="section section--bone ports" id="airports" aria-labelledby="ports-title">
+  <div class="wrap ports__grid">
+    <div class="data-card">
+      <p class="mono mono--silver">/ 06 Airports and stations</p>
+      <p class="data-card__num" aria-hidden="true">5</p>
+      <p class="mono mono--silver data-card__cap">Airports, plus private FBOs and Union&nbsp;Station</p>
+      <h2 id="ports-title" class="data-card__title">Airports and stations we&nbsp;serve</h2>
+      <p class="data-card__line">Curbside pickup or meet and greet, any hour of the day. Car seats on&nbsp;request.</p>
+      <a class="btn btn--fill" href="book/">Book an airport ride</a>
+    </div>
+    <ul class="ports__list">
+      <li><a href="book/"><span class="ports__code">ORD</span><span class="ports__name">O'Hare International</span><span class="ports__kind mono">Airport</span></a></li>
+      <li><a href="book/"><span class="ports__code">MDW</span><span class="ports__name">Midway International</span><span class="ports__kind mono">Airport</span></a></li>
+      <li><a href="book/"><span class="ports__code">PWK</span><span class="ports__name">Chicago Executive, Wheeling</span><span class="ports__kind mono">Airport</span></a></li>
+      <li><a href="book/"><span class="ports__code">GYY</span><span class="ports__name">Gary/Chicago International</span><span class="ports__kind mono">Airport</span></a></li>
+      <li><a href="book/"><span class="ports__code">MKE</span><span class="ports__name">Milwaukee Mitchell International</span><span class="ports__kind mono">Airport</span></a></li>
+      <li><a href="book/"><span class="ports__code">FBO</span><span class="ports__name">Private FBOs at O'Hare and Midway</span><span class="ports__kind mono">Private</span></a></li>
+      <li><a href="book/"><span class="ports__code">CHI</span><span class="ports__name">Chicago Union Station</span><span class="ports__kind mono">Train</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 9. FAQ (Tracks&Co label column left, accordion right on hairlines) -->
+<section class="section section--dark faq-home" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-home__grid">
+    <div class="faq-home__side">
+      <p class="mono mono--silver">/ 07 FAQ</p>
+      <h2 id="faq-title" class="sec-title"><span class="heavy">Questions</span> <span class="thin">before you ride.</span></h2>
+      <p class="faq-home__lead">Booking, prices and what happens on the&nbsp;day.</p>
+      <a class="arrow-link" href="book/">Book a ride</a>
+    </div>
+    <div class="faq">
+      <details open><summary><span class="mono">01</span>How do I get a price before I book?</summary><p>Enter your trip on the booking page and you see the flat rate before you pay. The price you see is the price you&nbsp;pay.</p></details>
+      <details><summary><span class="mono">02</span>Is this a shared ride?</summary><p>No. Every ride is private. It's just you and your&nbsp;party.</p></details>
+      <details><summary><span class="mono">03</span>Do you do early morning and late night rides?</summary><p>Yes. We run 24 hours a day, every day of the year, holidays&nbsp;included.</p></details>
+      <details><summary><span class="mono">04</span>My flight is delayed. Will my driver still be there?</summary><p>Yes. We track your flight and move the pickup time with it, so your driver is there when you&nbsp;land.</p></details>
+      <details><summary><span class="mono">05</span>Do you provide car seats?</summary><p>Yes, at no extra cost: infant seats, convertible seats and boosters. Tell us your kids' ages when you&nbsp;book.</p></details>
+      <details><summary><span class="mono">06</span>How many people and bags fit?</summary><p>A sedan takes up to 3 passengers and 3 bags. An SUV takes up to 6 passengers with room for more&nbsp;luggage.</p></details>
+      <details><summary><span class="mono">07</span>Can I book a ride for today?</summary><p>For rides in the next 12 hours, please call or text <a class="nowrap" href="tel:+13125550142">(312) 555-0142</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 10. Book band (Le Mans closing data card: one huge thin number, two buttons) -->
+<section class="urgent" aria-labelledby="urgent-title">
+  <div class="wrap">
+    <div class="urgent__card">
+      <div class="urgent__top">
+        <p class="mono mono--silver">/ 08 Book your ride</p>
+        <p class="mono mono--silver">Reservations, 24/7</p>
+      </div>
+      <h2 id="urgent-title" class="urgent__title"><span class="heavy">Ready when</span> <span class="thin">you are.</span></h2>
+      <a class="urgent__num" href="tel:+13125550142" aria-label="Call (312) 555-0142">(312) 555-0142</a>
+      <div class="urgent__bottom">
+        <p>Book online any time. For rides in the next 12 hours, call or text <a class="nowrap" href="sms:+13125550142">(312) 555-0142</a>.</p>
+        <div class="urgent__actions">
+          <a class="btn btn--fill btn--lg" href="book/">Book Now</a>
+          <a class="btn btn--line btn--lg" href="sms:+13125550142">Text us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 11. Footer (Tracks&Co mono column labels, Le Mans footer card, hover wordmark) -->
+<footer class="site-footer">
+  <div class="footer__card">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="wordmark wordmark--footer" href="./" aria-label="Kinzie Black Car, home"><span class="wordmark__name">Kinzie</span><span class="wordmark__sub mono">Black car<br>Chicago</span></a>
+        <p class="footer__tag">Private black car service across Chicago and the North Shore, 24/7.</p>
+        <p class="mono mono--silver">Reservations, 24/7</p>
+        <a class="footer__phone" href="tel:+13125550142">(312) 555-0142</a>
+        <a class="footer__email" href="mailto:hello@kinzieblackcar.com">hello@kinzieblackcar.com</a>
+        <p class="footer__address">742 W Kinzie St<br>Chicago, IL 60654</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h2 class="mono mono--silver">Services</h2>
+          <ul>
+            <li><a href="#services">O'Hare and Midway</a></li>
+            <li><a href="#services">Corporate and roadshows</a></li>
+            <li><a href="#services">Weddings</a></li>
+            <li><a href="#services">Prom</a></li>
+            <li><a href="#services">Concerts and games</a></li>
+            <li><a href="#services">Lakefront and city tours</a></li>
+            <li><a href="#services">Hourly car service</a></li>
+            <li><a href="#services">Nights out</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mono mono--silver">Airports</h2>
+          <ul>
+            <li><a href="#airports">ORD, O'Hare</a></li>
+            <li><a href="#airports">MDW, Midway</a></li>
+            <li><a href="#airports">PWK, Chicago Executive</a></li>
+            <li><a href="#airports">GYY, Gary/Chicago</a></li>
+            <li><a href="#airports">MKE, Milwaukee</a></li>
+            <li><a href="#airports">Private FBOs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="mono mono--silver">Company</h2>
+          <ul>
+            <li><a href="#why">Why Kinzie</a></li>
+            <li><a href="#kids">Car seats</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="book/">Book a ride</a></li>
+            <li><a href="sms:+13125550142">Text (312) 555-0142</a></li>
+            <li><a href="credits/">Photo credits</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <p>&copy; 2026 Kinzie Black Car.</p>
+      <p class="footer__demo">Demo website by <a href="https://thinkfirststudios.com" target="_blank" rel="noopener">ThinkFirst Studios</a>. Kinzie Black Car is a fictional business.</p>
+    </div>
+  </div>
+  <!-- Hover wordmark (TextHoverEffect from Nur UI's hover footer, ported to plain SVG and JS, silver and ivory instead of rainbow) -->
+  <div class="footer__mark" aria-hidden="true">
+    <svg class="hover-mark" data-hover-mark viewBox="0 0 1400 200" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="hmSheen" gradientUnits="userSpaceOnUse" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#8F8C87"/>
+          <stop offset="30%" stop-color="#BDBAB4"/>
+          <stop offset="50%" stop-color="#FFFFFF"/>
+          <stop offset="70%" stop-color="#F4F1EA"/>
+          <stop offset="100%" stop-color="#BDBAB4"/>
+        </linearGradient>
+        <radialGradient id="hmReveal" gradientUnits="userSpaceOnUse" r="20%" cx="50%" cy="50%">
+          <stop offset="0%" stop-color="white"/>
+          <stop offset="100%" stop-color="black"/>
+        </radialGradient>
+        <mask id="hmMask"><rect x="0" y="0" width="100%" height="100%" fill="url(#hmReveal)"/></mask>
+      </defs>
+      <text class="hm hm--ghost" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle">Kinzie</text>
+      <text class="hm hm--draw" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle">Kinzie</text>
+      <text class="hm hm--sheen" x="50%" y="50%" text-anchor="middle" dominant-baseline="middle" stroke="url(#hmSheen)" mask="url(#hmMask)">Kinzie</text>
+    </svg>
+  </div>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="btn btn--fill" href="book/">Book Now</a>
+  <a class="btn btn--line" href="tel:+13125550142">Call (312) 555-0142</a>
+</div>
+
+<script src="assets/js/site.js?v=1" defer></script>
+</body>
+</html>

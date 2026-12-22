@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TFS portfolio demo. Kinzie Black Car is a fictional business. This page books nothing and sends nothing. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Book a ride | Kinzie Black Car (TFS demo)</title>
+<meta name="description" content="Demo booking page for Kinzie Black Car, a fictional Chicago black car service built by ThinkFirst Studios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100,200..900;1,100,200..400&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="../assets/css/site.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header is-solid">
+  <div class="site-header__inner">
+    <a class="site-logo wordmark" href="../" aria-label="Kinzie Black Car, home">
+      <span class="wordmark__name">Kinzie</span><span class="wordmark__sub mono">Black car<br>Chicago</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="../#services">Services</a>
+      <a href="../#airports">Airports</a>
+      <a href="../#where">Destinations</a>
+      <a href="../#faq">FAQ</a>
+    </nav>
+    <div class="site-actions">
+      <a class="site-phone" href="tel:+13125550142">(312) 555-0142</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile">
+  <a href="../#services">Services</a>
+  <a href="../#airports">Airports</a>
+  <a href="../#where">Destinations</a>
+  <a href="../#faq">FAQ</a>
+  <a class="mm-phone" href="tel:+13125550142">Call (312) 555-0142</a>
+</nav>
+
+<main id="main">
+  <section class="page-top" aria-labelledby="book-title">
+    <div class="wrap">
+      <p class="mono mono--silver">/ Book a ride</p>
+      <h1 id="book-title" class="sec-title"><span class="heavy">Where are we</span> <span class="thin">taking you?</span></h1>
+      <p>Tell us the pickup, the drop-off and when. You see your flat rate before you&nbsp;pay.</p>
+    </div>
+  </section>
+
+  <section class="page-body">
+    <div class="wrap book__grid">
+      <div>
+        <p class="demo-note">This is a demo booking page. Kinzie Black Car is a fictional business, so nothing you enter here is sent anywhere and no ride is&nbsp;booked.</p>
+        <form class="book-form" data-demo-book novalidate>
+          <label class="full"><span>Pickup</span><input name="pickup" type="text" autocomplete="off" placeholder="Address, hotel or airport"></label>
+          <label class="full"><span>Drop-off</span><input name="dropoff" type="text" autocomplete="off" placeholder="Address, hotel or airport"></label>
+          <label><span>Date</span><input name="date" type="date"></label>
+          <label><span>Time</span><input name="time" type="time"></label>
+          <label><span>Passengers</span>
+            <select name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
+          </label>
+          <label><span>Car</span>
+            <select name="car"><option>Sedan, up to 3 passengers</option><option>SUV, up to 6 passengers</option></select>
+          </label>
+          <label class="check full"><input name="seats" type="checkbox"> I need car seats for kids</label>
+          <button class="btn btn--ink btn--lg full" type="submit">See my flat rate</button>
+        </form>
+        <div class="book-done" data-demo-done hidden role="status">
+          <p class="mono">Demo only</p>
+          <p>No ride was booked and nothing was sent. On a real site, this is where the customer would see their flat rate and pay.</p>
+        </div>
+      </div>
+      <aside class="info-card">
+        <p class="mono info-card__label">Same-day rides</p>
+        <p>For rides in the next 12 hours, call or&nbsp;text.</p>
+        <a class="info-card__phone" href="tel:+13125550142">(312) 555-0142</a>
+        <div class="info-card__foot"><a class="arrow-link" href="sms:+13125550142">Text us</a><span class="mono">24/7</span></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer__card footer__card--slim">
+    <div class="wrap">
+      <div class="footer__legal">
+        <p>&copy; 2026 Kinzie Black Car.</p>
+        <p class="footer__demo">Demo website by <a href="https://thinkfirststudios.com" target="_blank" rel="noopener">ThinkFirst Studios</a>. Kinzie Black Car is a fictional business.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="btn btn--fill" href="#main">Book Now</a>
+  <a class="btn btn--line" href="tel:+13125550142">Call (312) 555-0142</a>
+</div>
+
+<script src="../assets/js/site.js?v=1" defer></script>
+</body>
+</html>
